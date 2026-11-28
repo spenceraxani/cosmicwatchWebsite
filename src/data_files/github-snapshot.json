@@ -1,9 +1,15 @@
 {
-  "takenAt": "2026-11-13T23:44:38.012Z",
+  "takenAt": "2026-11-28T17:35:51.852Z",
   "firmware": "1.1.52",
-  "lastUpdate": "2026-07-20T15:42:37-04:00",
-  "commitCount": 47,
+  "lastUpdate": "2026-11-28T09:13:37-05:00",
+  "commitCount": 48,
   "commits": [
+    {
+      "sha": "3205c6aee808767fcb49cc3d882ff694acfa62ce",
+      "date": "2026-11-28T09:13:37-05:00",
+      "author": "Spencer Axani",
+      "message": "Updating to an HTML GUI"
+    },
     {
       "sha": "ade742d77e8be6e7f53b5547c4778736e3eef4cc",
       "date": "2026-07-20T15:42:37-04:00",
