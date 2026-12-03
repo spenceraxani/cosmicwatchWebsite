@@ -1,9 +1,15 @@
 {
-  "takenAt": "2026-11-28T17:35:51.852Z",
-  "firmware": "1.1.52",
-  "lastUpdate": "2026-11-28T09:13:37-05:00",
-  "commitCount": 48,
+  "takenAt": "2026-12-03T11:39:56.532Z",
+  "firmware": "2.00.03",
+  "lastUpdate": "2026-12-02T05:58:13-05:00",
+  "commitCount": 49,
   "commits": [
+    {
+      "sha": "6635467eb2112248af15f0eab3c87ec6a145d685",
+      "date": "2026-12-02T05:58:13-05:00",
+      "author": "Spencer Axani",
+      "message": "updating firmware, should fix buzzer"
+    },
     {
       "sha": "3205c6aee808767fcb49cc3d882ff694acfa62ce",
       "date": "2026-11-28T09:13:37-05:00",
@@ -356,7 +362,7 @@
     }
   ],
   "links": {
-    "firmware": "Firmware/CosmicWatch_v3X.1.1.52.uf2",
+    "firmware": "Firmware/Firmware_v3X_2.00.03.uf2",
     "gerbers": "PCB/PCB_Gerber_Files_v28.zip",
     "purchasingList": "Purchasing_List_v3X_sa.xlsx",
     "placementSheet": "Component_Placement_Sheet.xlsx",
