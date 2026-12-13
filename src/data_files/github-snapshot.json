@@ -1,9 +1,15 @@
 {
-  "takenAt": "2026-12-03T11:39:56.532Z",
-  "firmware": "2.00.03",
-  "lastUpdate": "2026-12-02T05:58:13-05:00",
-  "commitCount": 49,
+  "takenAt": "2026-12-13T01:13:38.225Z",
+  "firmware": "2.00.04",
+  "lastUpdate": "2026-12-12T05:45:22-05:00",
+  "commitCount": 50,
   "commits": [
+    {
+      "sha": "05f09d7d6c7c10f287fdb54c1d0fb9fefb1727a0",
+      "date": "2026-12-12T05:45:22-05:00",
+      "author": "Spencer Axani",
+      "message": "Update firmware with Buzzer fix"
+    },
     {
       "sha": "6635467eb2112248af15f0eab3c87ec6a145d685",
       "date": "2026-12-02T05:58:13-05:00",
@@ -362,7 +368,7 @@
     }
   ],
   "links": {
-    "firmware": "Firmware/Firmware_v3X_2.00.03.uf2",
+    "firmware": "Firmware/Firmware_v3X_2.00.04.uf2",
     "gerbers": "PCB/PCB_Gerber_Files_v28.zip",
     "purchasingList": "Purchasing_List_v3X_sa.xlsx",
     "placementSheet": "Component_Placement_Sheet.xlsx",
